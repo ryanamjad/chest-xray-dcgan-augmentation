@@ -162,15 +162,12 @@ chest-xray-dcgan-augmentation/
 │   ├── train.py                      # Training loop with CLI arguments
 │   └── generate_samples.py           # Generate new images from trained model
 │
-├── images/
-│   ├── architecture.png              # DCGAN architecture diagram
-│   ├── training_losses.png           # Loss curves plot
-│   ├── discriminator_scores.png      # Real vs Fake score plot
-│   ├── generated_samples.png         # Generated X-ray samples
-│   └── real_dataset_sample.png       # Original dataset samples
-│
-└── reports/
-    └── Project_Report.pdf            # Detailed project report
+└── images/
+    ├── architecture.png              # DCGAN architecture diagram
+    ├── training_losses.png           # Loss curves plot
+    ├── discriminator_scores.png      # Real vs Fake score plot
+    ├── generated_samples.png         # Generated X-ray samples
+    └── real_dataset_sample.png       # Original dataset samples
 ```
 
 ---
