@@ -1,0 +1,34 @@
+# Data
+*.zip
+chest_xray/
+data/
+
+# Kaggle
+kaggle.json
+
+# Model checkpoints
+*.pth
+*.pt
+generated_outputs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
